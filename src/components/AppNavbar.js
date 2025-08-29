@@ -20,7 +20,7 @@ export default function AppNavbar() {
                           
              {user && user.id ? (
               <>
-              <Nav.Link as={NavLink} to="/workouts" exact="true">My Workout</Nav.Link>
+              <Nav.Link as={NavLink} to="/getMyWorkouts" exact="true">My Workout</Nav.Link>
               <Nav.Link as={NavLink} to="/addWorkout" exact="true">Add Workout</Nav.Link>
               <Nav.Link as={NavLink} to="/logout" exact="true">Logout</Nav.Link>
 

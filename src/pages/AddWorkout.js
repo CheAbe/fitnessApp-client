@@ -50,10 +50,8 @@ export default function AddWorkout() {
         setStatus("pending");
 
         setModalMessage("Workout added successfully!");
-        // Show modal first
         setShowModal(true);
-        // Navigate after the modal shows
-        setTimeout(() => navigate("/workouts"), 1000);
+        
       } else {
         setModalMessage("Something went wrong. Please try again.");
         setShowModal(true);
